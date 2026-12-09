@@ -27,11 +27,16 @@ export interface ServiceItem {
 export const COMPANY_FACTS = {
   name: "Meddy Oil & Gas Limited",
   shortName: "Meddy Oil & Gas",
+  contactName: "Opiah Vera",
   tagline: "Engineering the Energy Future",
   eyebrow: "Oil and gas services from Lagos",
-  address: "8B Ayigoro Street, Springbay Estate, Ikate Elegushi, Lekki Phase 1, Lagos, Nigeria",
-  email: process.env.NEXT_PUBLIC_SITE_EMAIL ?? "",
-  phone: "",
+  address: "8b Ayigoro Springbay Estate, Elegushi Ikate, Lekki Phase 1, Lagos, Nigeria",
+  email: process.env.NEXT_PUBLIC_SITE_EMAIL || "info@meddyoilgasltd.com",
+  phone: "09030476089, 0902 902 1713",
+  phones: [
+    { display: "09030476089", href: "tel:+2349030476089" },
+    { display: "0902 902 1713", href: "tel:+2349029021713" },
+  ],
   jurisdiction: "Lekki, Lagos State, Nigeria",
 };
 

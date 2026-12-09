@@ -153,6 +153,12 @@ export default function Footer() {
             <div className="text-sm text-white/70 leading-relaxed font-body">
               {COMPANY_FACTS.address}
             </div>
+            <div className="text-sm text-white/80 font-body">
+              Contact: {COMPANY_FACTS.contactName}
+            </div>
+            <div className="text-sm text-white/70 font-body">
+              {COMPANY_FACTS.phone}
+            </div>
             {COMPANY_FACTS.email && (
               <div className="pt-2 text-sm text-[#F69E28]">
                 <a href={`mailto:${COMPANY_FACTS.email}`} className="hover:underline">

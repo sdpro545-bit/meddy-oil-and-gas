@@ -155,6 +155,19 @@ export default function ContactSection({ headingAs = "h2" }: { headingAs?: "h1" 
                   <div className="font-body text-sm text-white/70 leading-relaxed max-w-sm mt-1">
                     {COMPANY_FACTS.address}
                   </div>
+                  <div className="font-body text-sm text-white/85 mt-2">
+                    Contact: <span className="font-semibold text-white">{COMPANY_FACTS.contactName}</span>
+                  </div>
+                  <div className="font-body text-sm text-white/80 mt-1 space-x-2">
+                    {COMPANY_FACTS.phones.map((p, idx) => (
+                      <span key={p.href}>
+                        {idx > 0 && <span className="text-white/40 mr-2">/</span>}
+                        <a href={p.href} className="hover:text-[#F69E28] transition-colors">
+                          {p.display}
+                        </a>
+                      </span>
+                    ))}
+                  </div>
                   <a
                     href="https://maps.google.com/?q=Ikate+Elegushi+Lekki+Phase+1+Lagos+Nigeria"
                     target="_blank"

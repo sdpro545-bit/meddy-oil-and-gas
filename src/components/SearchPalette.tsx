@@ -31,7 +31,7 @@ const POPULAR_ITEMS: SearchDoc[] = [
     group: "Pages" as const,
     title: "Contact & Office Location",
     url: "/contact",
-    summary: "Plot 3, Block 109, Victoria Arobieke Street, Lekki Phase 1, Lagos, Nigeria.",
+    summary: "8b Ayigoro Springbay Estate, Elegushi Ikate, Lekki Phase 1, Lagos, Nigeria.",
     keywords: "",
     body: "",
   },

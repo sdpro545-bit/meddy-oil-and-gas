@@ -96,8 +96,8 @@ export const PAGES_INDEX: Omit<SearchDoc, "id">[] = [
     title: "Contact & Office Location",
     url: "/contact",
     summary: "Reach our Lekki Phase 1, Lagos office for service enquiries and commercial support.",
-    keywords: "contact address phone email location lagos lekki victoria arobieke enquiry service",
-    body: "Plot 3, Block 109, Victoria Arobieke Street, Lekki Phase 1, Lagos, Nigeria. Submit service and mobilisation enquiries online.",
+    keywords: "contact address phone email location lagos lekki springbay estate enquiry service",
+    body: "8b Ayigoro Springbay Estate, Elegushi Ikate, Lekki Phase 1, Lagos, Nigeria. Submit service and mobilisation enquiries online.",
   },
   {
     group: "Pages",

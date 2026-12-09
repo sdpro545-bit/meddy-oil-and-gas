@@ -50,7 +50,7 @@ export default function RootLayout({
     name: COMPANY_FACTS.name,
     address: {
       "@type": "PostalAddress",
-      streetAddress: "8B Ayigoro Street, Springbay Estate, Ikate Elegushi, Lekki Phase 1",
+      streetAddress: "8b Ayigoro Springbay Estate, Elegushi Ikate, Lekki Phase 1",
       addressLocality: "Lagos",
       addressCountry: "NG",
     },
