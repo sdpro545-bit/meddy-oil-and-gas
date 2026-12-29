@@ -62,7 +62,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-12 border-b border-white/10">
           {/* Brand Info (4 cols) */}
           <div className="lg:col-span-4 space-y-4">
-            <AppLink href="/" className="flex items-center gap-3 group inline-flex">
+            <AppLink href="/" className="inline-flex items-center gap-3 group">
               <div className="w-10 h-10 rounded-[2px] bg-white p-1 flex items-center justify-center">
                 <img
                   src="/meddy-mark.png"
@@ -161,7 +161,7 @@ export default function Footer() {
             </div>
             {COMPANY_FACTS.email && (
               <div className="pt-2 text-sm text-[#F69E28]">
-                <a href={`mailto:${COMPANY_FACTS.email}`} className="hover:underline">
+                <a href={`mailto:${COMPANY_FACTS.email}`} className="hover:underline break-all">
                   {COMPANY_FACTS.email}
                 </a>
               </div>
@@ -170,11 +170,11 @@ export default function Footer() {
         </div>
 
         {/* Legal & Copyright Row */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-white/60 gap-4">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-white/60 gap-4 text-center sm:text-left">
           <div>
             &copy; {currentYear} {COMPANY_FACTS.name}. All rights reserved.
           </div>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center sm:justify-end gap-x-6 gap-y-2">
             <AppLink href="/privacy" className="hover:text-white transition-colors">
               Privacy Policy
             </AppLink>
